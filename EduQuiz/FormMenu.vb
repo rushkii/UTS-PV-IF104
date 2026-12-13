@@ -19,7 +19,14 @@ Public Class FormMenu
     Private Sub SambungkanKartu(kartu As KartuPanel, pilihan As RadioButton, keterangan As Label)
         AddHandler kartu.Click, Sub() pilihan.Checked = True
         AddHandler keterangan.Click, Sub() pilihan.Checked = True
-        AddHandler pilihan.CheckedChanged, Sub() kartu.Terpilih = pilihan.Checked
+        AddHandler pilihan.CheckedChanged, Sub()
+                                               kartu.Terpilih = pilihan.Checked
+                                               If pilihan.Checked Then
+                                                   If pilihan IsNot RadioButtonMatematika Then RadioButtonMatematika.Checked = False
+                                                   If pilihan IsNot RadioButtonIPA Then RadioButtonIPA.Checked = False
+                                                   If pilihan IsNot RadioButtonInggris Then RadioButtonInggris.Checked = False
+                                               End If
+                                           End Sub
     End Sub
 
     Private Sub ButtonMulai_Click(sender As Object, e As EventArgs) Handles ButtonMulai.Click

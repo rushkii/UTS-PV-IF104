@@ -17,208 +17,259 @@ Partial Class FormTentang
 
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container()
-        Me.PictureBoxLogo = New System.Windows.Forms.PictureBox()
-        Me.LabelNamaApp = New System.Windows.Forms.Label()
-        Me.LabelVersi = New System.Windows.Forms.Label()
-        Me.LabelInfo = New System.Windows.Forms.Label()
-        Me.GroupBoxAnggota = New System.Windows.Forms.GroupBox()
-        Me.LabelAnggota1 = New System.Windows.Forms.Label()
-        Me.LabelNim1 = New System.Windows.Forms.Label()
-        Me.LabelAnggota2 = New System.Windows.Forms.Label()
-        Me.LabelNim2 = New System.Windows.Forms.Label()
-        Me.LabelAnggota3 = New System.Windows.Forms.Label()
-        Me.LabelNim3 = New System.Windows.Forms.Label()
-        Me.LabelAnggota4 = New System.Windows.Forms.Label()
-        Me.LabelNim4 = New System.Windows.Forms.Label()
-        Me.PanelBawah = New System.Windows.Forms.Panel()
-        Me.ButtonOK = New System.Windows.Forms.Button()
-        Me.SuspendLayout()
-        '
-        'PictureBoxLogo
-        '
-        Me.PictureBoxLogo.Name = "PictureBoxLogo"
-        Me.PictureBoxLogo.BackColor = System.Drawing.Color.Transparent
-        Me.PictureBoxLogo.Location = New System.Drawing.Point(18, 15)
-        Me.PictureBoxLogo.Size = New System.Drawing.Size(36, 36)
-        '
-        'LabelNamaApp
-        '
-        Me.LabelNamaApp.Name = "LabelNamaApp"
-        Me.LabelNamaApp.AutoSize = True
-        Me.LabelNamaApp.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNamaApp.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelNamaApp.Location = New System.Drawing.Point(65, 15)
-        Me.LabelNamaApp.Text = "EduQuiz"
-        Me.LabelNamaApp.Font = New System.Drawing.Font("Segoe UI", 16!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelVersi
-        '
-        Me.LabelVersi.Name = "LabelVersi"
-        Me.LabelVersi.AutoSize = True
-        Me.LabelVersi.BackColor = System.Drawing.Color.Transparent
-        Me.LabelVersi.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelVersi.Location = New System.Drawing.Point(65, 37)
-        Me.LabelVersi.Text = "Versi 1.0"
-        Me.LabelVersi.Font = New System.Drawing.Font("Segoe UI", 10!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelInfo
-        '
-        Me.LabelInfo.Name = "LabelInfo"
-        Me.LabelInfo.AutoSize = False
-        Me.LabelInfo.BackColor = System.Drawing.Color.Transparent
-        Me.LabelInfo.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelInfo.Location = New System.Drawing.Point(18, 60)
-        Me.LabelInfo.Text = "Aplikasi kuis interaktif untuk latihan siswa. Dibuat untuk tugas kelompok mata kuliah [NAMA MATA KULIAH]."
-        Me.LabelInfo.Size = New System.Drawing.Size(322, 32)
-        '
-        'GroupBoxAnggota
-        '
-        Me.GroupBoxAnggota.Name = "GroupBoxAnggota"
-        Me.GroupBoxAnggota.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.GroupBoxAnggota.Location = New System.Drawing.Point(19, 107)
-        Me.GroupBoxAnggota.Size = New System.Drawing.Size(322, 83)
-        Me.GroupBoxAnggota.Text = "Anggota Kelompok"
-        Me.GroupBoxAnggota.Font = New System.Drawing.Font("Segoe UI", 10!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelAnggota1
-        '
-        Me.LabelAnggota1.Name = "LabelAnggota1"
-        Me.LabelAnggota1.AutoSize = True
-        Me.LabelAnggota1.BackColor = System.Drawing.Color.Transparent
-        Me.LabelAnggota1.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelAnggota1.Location = New System.Drawing.Point(10, 11)
-        Me.LabelAnggota1.Text = "[Nama Anggota 1]"
-        '
-        'LabelNim1
-        '
-        Me.LabelNim1.Name = "LabelNim1"
-        Me.LabelNim1.AutoSize = False
-        Me.LabelNim1.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNim1.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelNim1.Location = New System.Drawing.Point(232, 11)
-        Me.LabelNim1.Text = "[NIM]"
-        Me.LabelNim1.Size = New System.Drawing.Size(80, 15)
-        Me.LabelNim1.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'LabelAnggota2
-        '
-        Me.LabelAnggota2.Name = "LabelAnggota2"
-        Me.LabelAnggota2.AutoSize = True
-        Me.LabelAnggota2.BackColor = System.Drawing.Color.Transparent
-        Me.LabelAnggota2.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelAnggota2.Location = New System.Drawing.Point(10, 27)
-        Me.LabelAnggota2.Text = "[Nama Anggota 2]"
-        '
-        'LabelNim2
-        '
-        Me.LabelNim2.Name = "LabelNim2"
-        Me.LabelNim2.AutoSize = False
-        Me.LabelNim2.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNim2.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelNim2.Location = New System.Drawing.Point(232, 27)
-        Me.LabelNim2.Text = "[NIM]"
-        Me.LabelNim2.Size = New System.Drawing.Size(80, 15)
-        Me.LabelNim2.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'LabelAnggota3
-        '
-        Me.LabelAnggota3.Name = "LabelAnggota3"
-        Me.LabelAnggota3.AutoSize = True
-        Me.LabelAnggota3.BackColor = System.Drawing.Color.Transparent
-        Me.LabelAnggota3.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelAnggota3.Location = New System.Drawing.Point(10, 43)
-        Me.LabelAnggota3.Text = "[Nama Anggota 3]"
-        '
-        'LabelNim3
-        '
-        Me.LabelNim3.Name = "LabelNim3"
-        Me.LabelNim3.AutoSize = False
-        Me.LabelNim3.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNim3.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelNim3.Location = New System.Drawing.Point(232, 43)
-        Me.LabelNim3.Text = "[NIM]"
-        Me.LabelNim3.Size = New System.Drawing.Size(80, 15)
-        Me.LabelNim3.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'LabelAnggota4
-        '
-        Me.LabelAnggota4.Name = "LabelAnggota4"
-        Me.LabelAnggota4.AutoSize = True
-        Me.LabelAnggota4.BackColor = System.Drawing.Color.Transparent
-        Me.LabelAnggota4.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelAnggota4.Location = New System.Drawing.Point(10, 59)
-        Me.LabelAnggota4.Text = "[Nama Anggota 4]"
-        '
-        'LabelNim4
-        '
-        Me.LabelNim4.Name = "LabelNim4"
-        Me.LabelNim4.AutoSize = False
-        Me.LabelNim4.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNim4.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelNim4.Location = New System.Drawing.Point(232, 59)
-        Me.LabelNim4.Text = "[NIM]"
-        Me.LabelNim4.Size = New System.Drawing.Size(80, 15)
-        Me.LabelNim4.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'PanelBawah
-        '
-        Me.PanelBawah.Name = "PanelBawah"
-        Me.PanelBawah.BackColor = System.Drawing.Color.FromArgb(240, 240, 240)
-        Me.PanelBawah.Dock = System.Windows.Forms.DockStyle.Bottom
-        Me.PanelBawah.Location = New System.Drawing.Point(0, 240)
-        Me.PanelBawah.Size = New System.Drawing.Size(360, 50)
-        '
-        'ButtonOK
-        '
-        Me.ButtonOK.Name = "ButtonOK"
-        Me.ButtonOK.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.ButtonOK.Location = New System.Drawing.Point(275, 15)
-        Me.ButtonOK.Size = New System.Drawing.Size(65, 22)
-        Me.ButtonOK.Text = "OK"
-        Me.ButtonOK.UseVisualStyleBackColor = False
-        Me.ButtonOK.Cursor = System.Windows.Forms.Cursors.Default
-        Me.ButtonOK.BackColor = System.Drawing.Color.FromArgb(0, 103, 192)
-        Me.ButtonOK.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.ButtonOK.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.ButtonOK.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(0, 90, 158)
-        Me.ButtonOK.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(26, 120, 201)
-        Me.ButtonOK.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(0, 90, 158)
-        Me.ButtonOK.DialogResult = System.Windows.Forms.DialogResult.OK
-        '
-        'FormTentang
-        '
-        Me.Name = "FormTentang"
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(96!, 96!)
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi
-        Me.BackColor = System.Drawing.Color.FromArgb(252, 252, 252)
-        Me.ClientSize = New System.Drawing.Size(360, 290)
-        Me.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        Me.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog
-        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent
-        Me.Text = "Tentang EduQuiz"
-        Me.MaximizeBox = False
-        Me.AcceptButton = Me.ButtonOK
-        Me.CancelButton = Me.ButtonOK
-        Me.MinimizeBox = False
-        Me.ShowInTaskbar = False
-        Me.Controls.Add(Me.PictureBoxLogo)
-        Me.Controls.Add(Me.LabelNamaApp)
-        Me.Controls.Add(Me.LabelVersi)
-        Me.Controls.Add(Me.LabelInfo)
-        Me.Controls.Add(Me.GroupBoxAnggota)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelAnggota1)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelNim1)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelAnggota2)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelNim2)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelAnggota3)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelNim3)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelAnggota4)
-        Me.GroupBoxAnggota.Controls.Add(Me.LabelNim4)
-        Me.Controls.Add(Me.PanelBawah)
-        Me.PanelBawah.Controls.Add(Me.ButtonOK)
-        Me.ResumeLayout(False)
+        PictureBoxLogo = New PictureBox()
+        LabelNamaApp = New Label()
+        LabelVersi = New Label()
+        LabelInfo = New Label()
+        GroupBoxAnggota = New GroupBox()
+        Label1 = New Label()
+        LabelAnggota5 = New Label()
+        LabelAnggota1 = New Label()
+        LabelNim1 = New Label()
+        LabelAnggota2 = New Label()
+        LabelNim2 = New Label()
+        LabelAnggota3 = New Label()
+        LabelNim3 = New Label()
+        LabelAnggota4 = New Label()
+        LabelNim4 = New Label()
+        PanelBawah = New Panel()
+        ButtonOK = New Button()
+        CType(PictureBoxLogo, ComponentModel.ISupportInitialize).BeginInit()
+        GroupBoxAnggota.SuspendLayout()
+        PanelBawah.SuspendLayout()
+        SuspendLayout()
+        ' 
+        ' PictureBoxLogo
+        ' 
+        PictureBoxLogo.BackColor = Color.Transparent
+        PictureBoxLogo.Location = New Point(18, 15)
+        PictureBoxLogo.Name = "PictureBoxLogo"
+        PictureBoxLogo.Size = New Size(36, 36)
+        PictureBoxLogo.TabIndex = 0
+        PictureBoxLogo.TabStop = False
+        ' 
+        ' LabelNamaApp
+        ' 
+        LabelNamaApp.AutoSize = True
+        LabelNamaApp.BackColor = Color.Transparent
+        LabelNamaApp.Font = New Font("Segoe UI", 16F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelNamaApp.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelNamaApp.Location = New Point(65, 15)
+        LabelNamaApp.Name = "LabelNamaApp"
+        LabelNamaApp.Size = New Size(74, 21)
+        LabelNamaApp.TabIndex = 1
+        LabelNamaApp.Text = "EduQuiz"
+        ' 
+        ' LabelVersi
+        ' 
+        LabelVersi.AutoSize = True
+        LabelVersi.BackColor = Color.Transparent
+        LabelVersi.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Pixel)
+        LabelVersi.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelVersi.Location = New Point(65, 37)
+        LabelVersi.Name = "LabelVersi"
+        LabelVersi.Size = New Size(39, 12)
+        LabelVersi.TabIndex = 2
+        LabelVersi.Text = "Versi 1.1"
+        ' 
+        ' LabelInfo
+        ' 
+        LabelInfo.BackColor = Color.Transparent
+        LabelInfo.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelInfo.Location = New Point(18, 60)
+        LabelInfo.Name = "LabelInfo"
+        LabelInfo.Size = New Size(322, 32)
+        LabelInfo.TabIndex = 3
+        LabelInfo.Text = "Aplikasi kuis interaktif untuk latihan siswa. Dibuat untuk tugas kelompok mata kuliah Pemrograman Visual."
+        ' 
+        ' GroupBoxAnggota
+        ' 
+        GroupBoxAnggota.Controls.Add(Label1)
+        GroupBoxAnggota.Controls.Add(LabelAnggota5)
+        GroupBoxAnggota.Controls.Add(LabelAnggota1)
+        GroupBoxAnggota.Controls.Add(LabelNim1)
+        GroupBoxAnggota.Controls.Add(LabelAnggota2)
+        GroupBoxAnggota.Controls.Add(LabelNim2)
+        GroupBoxAnggota.Controls.Add(LabelAnggota3)
+        GroupBoxAnggota.Controls.Add(LabelNim3)
+        GroupBoxAnggota.Controls.Add(LabelAnggota4)
+        GroupBoxAnggota.Controls.Add(LabelNim4)
+        GroupBoxAnggota.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Pixel)
+        GroupBoxAnggota.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        GroupBoxAnggota.Location = New Point(19, 107)
+        GroupBoxAnggota.Name = "GroupBoxAnggota"
+        GroupBoxAnggota.Size = New Size(322, 105)
+        GroupBoxAnggota.TabIndex = 4
+        GroupBoxAnggota.TabStop = False
+        GroupBoxAnggota.Text = "Anggota Kelompok"
+        ' 
+        ' Label1
+        ' 
+        Label1.BackColor = Color.Transparent
+        Label1.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        Label1.Location = New Point(232, 82)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(80, 15)
+        Label1.TabIndex = 9
+        Label1.Text = "250401010438"
+        Label1.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' LabelAnggota5
+        ' 
+        LabelAnggota5.AutoSize = True
+        LabelAnggota5.BackColor = Color.Transparent
+        LabelAnggota5.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelAnggota5.Location = New Point(10, 82)
+        LabelAnggota5.Name = "LabelAnggota5"
+        LabelAnggota5.Size = New Size(115, 12)
+        LabelAnggota5.TabIndex = 8
+        LabelAnggota5.Text = "TEGAR DWI KURNIAWAN"
+        ' 
+        ' LabelAnggota1
+        ' 
+        LabelAnggota1.AutoSize = True
+        LabelAnggota1.BackColor = Color.Transparent
+        LabelAnggota1.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelAnggota1.Location = New Point(10, 17)
+        LabelAnggota1.Name = "LabelAnggota1"
+        LabelAnggota1.RightToLeft = RightToLeft.No
+        LabelAnggota1.Size = New Size(129, 12)
+        LabelAnggota1.TabIndex = 0
+        LabelAnggota1.Text = "ARCELLINO IFANO DEKSTYA"
+        ' 
+        ' LabelNim1
+        ' 
+        LabelNim1.BackColor = Color.Transparent
+        LabelNim1.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelNim1.Location = New Point(232, 17)
+        LabelNim1.Name = "LabelNim1"
+        LabelNim1.Size = New Size(80, 15)
+        LabelNim1.TabIndex = 1
+        LabelNim1.Text = "250401020138"
+        LabelNim1.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' LabelAnggota2
+        ' 
+        LabelAnggota2.AutoSize = True
+        LabelAnggota2.BackColor = Color.Transparent
+        LabelAnggota2.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelAnggota2.Location = New Point(10, 33)
+        LabelAnggota2.Name = "LabelAnggota2"
+        LabelAnggota2.Size = New Size(113, 12)
+        LabelAnggota2.TabIndex = 2
+        LabelAnggota2.Text = "FAUZAN DWI PRASETYO"
+        ' 
+        ' LabelNim2
+        ' 
+        LabelNim2.BackColor = Color.Transparent
+        LabelNim2.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelNim2.Location = New Point(232, 33)
+        LabelNim2.Name = "LabelNim2"
+        LabelNim2.Size = New Size(80, 15)
+        LabelNim2.TabIndex = 3
+        LabelNim2.Text = "250401010474"
+        LabelNim2.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' LabelAnggota3
+        ' 
+        LabelAnggota3.AutoSize = True
+        LabelAnggota3.BackColor = Color.Transparent
+        LabelAnggota3.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelAnggota3.Location = New Point(10, 49)
+        LabelAnggota3.Name = "LabelAnggota3"
+        LabelAnggota3.Size = New Size(92, 12)
+        LabelAnggota3.TabIndex = 4
+        LabelAnggota3.Text = "MUHAMMAD RIZKI"
+        ' 
+        ' LabelNim3
+        ' 
+        LabelNim3.BackColor = Color.Transparent
+        LabelNim3.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelNim3.Location = New Point(232, 49)
+        LabelNim3.Name = "LabelNim3"
+        LabelNim3.Size = New Size(80, 15)
+        LabelNim3.TabIndex = 5
+        LabelNim3.Text = "250401010426"
+        LabelNim3.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' LabelAnggota4
+        ' 
+        LabelAnggota4.AutoSize = True
+        LabelAnggota4.BackColor = Color.Transparent
+        LabelAnggota4.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelAnggota4.Location = New Point(10, 65)
+        LabelAnggota4.Name = "LabelAnggota4"
+        LabelAnggota4.Size = New Size(54, 12)
+        LabelAnggota4.TabIndex = 6
+        LabelAnggota4.Text = "MUSTAKIM"
+        ' 
+        ' LabelNim4
+        ' 
+        LabelNim4.BackColor = Color.Transparent
+        LabelNim4.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelNim4.Location = New Point(232, 65)
+        LabelNim4.Name = "LabelNim4"
+        LabelNim4.Size = New Size(80, 15)
+        LabelNim4.TabIndex = 7
+        LabelNim4.Text = "250401010394"
+        LabelNim4.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' PanelBawah
+        ' 
+        PanelBawah.BackColor = Color.FromArgb(CByte(240), CByte(240), CByte(240))
+        PanelBawah.Controls.Add(ButtonOK)
+        PanelBawah.Dock = DockStyle.Bottom
+        PanelBawah.Location = New Point(0, 240)
+        PanelBawah.Name = "PanelBawah"
+        PanelBawah.Size = New Size(360, 50)
+        PanelBawah.TabIndex = 5
+        ' 
+        ' ButtonOK
+        ' 
+        ButtonOK.BackColor = Color.FromArgb(CByte(0), CByte(103), CByte(192))
+        ButtonOK.DialogResult = DialogResult.OK
+        ButtonOK.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(90), CByte(158))
+        ButtonOK.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(0), CByte(90), CByte(158))
+        ButtonOK.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(26), CByte(120), CByte(201))
+        ButtonOK.FlatStyle = FlatStyle.Flat
+        ButtonOK.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Pixel)
+        ButtonOK.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        ButtonOK.Location = New Point(275, 15)
+        ButtonOK.Name = "ButtonOK"
+        ButtonOK.Size = New Size(65, 22)
+        ButtonOK.TabIndex = 0
+        ButtonOK.Text = "OK"
+        ButtonOK.UseVisualStyleBackColor = False
+        ' 
+        ' FormTentang
+        ' 
+        AcceptButton = ButtonOK
+        AutoScaleDimensions = New SizeF(96F, 96F)
+        AutoScaleMode = AutoScaleMode.Dpi
+        BackColor = Color.FromArgb(CByte(252), CByte(252), CByte(252))
+        CancelButton = ButtonOK
+        ClientSize = New Size(360, 290)
+        Controls.Add(PictureBoxLogo)
+        Controls.Add(LabelNamaApp)
+        Controls.Add(LabelVersi)
+        Controls.Add(LabelInfo)
+        Controls.Add(GroupBoxAnggota)
+        Controls.Add(PanelBawah)
+        Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel)
+        ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        FormBorderStyle = FormBorderStyle.FixedDialog
+        MaximizeBox = False
+        MinimizeBox = False
+        Name = "FormTentang"
+        ShowInTaskbar = False
+        StartPosition = FormStartPosition.CenterParent
+        Text = "Tentang EduQuiz"
+        CType(PictureBoxLogo, ComponentModel.ISupportInitialize).EndInit()
+        GroupBoxAnggota.ResumeLayout(False)
+        GroupBoxAnggota.PerformLayout()
+        PanelBawah.ResumeLayout(False)
+        ResumeLayout(False)
+        PerformLayout()
 
     End Sub
 
@@ -237,4 +288,6 @@ Partial Class FormTentang
     Friend WithEvents LabelNim4 As System.Windows.Forms.Label
     Friend WithEvents PanelBawah As System.Windows.Forms.Panel
     Friend WithEvents ButtonOK As System.Windows.Forms.Button
+    Friend WithEvents LabelAnggota5 As Label
+    Friend WithEvents Label1 As Label
 End Class

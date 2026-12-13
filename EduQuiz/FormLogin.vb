@@ -9,8 +9,18 @@ Public Class FormLogin
     End Sub
 
     Private Sub ButtonMasuk_Click(sender As Object, e As EventArgs) Handles ButtonMasuk.Click
-        If String.IsNullOrWhiteSpace(TextBoxNama.Text) Then
+        Dim inputNama As String = TextBoxNama.Text.Trim()
+
+        If String.IsNullOrWhiteSpace(inputNama) Then
             MessageBox.Show("Nama belum diisi. Silakan masukkan nama terlebih dahulu.", "Peringatan",
+                            MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            TextBoxNama.Focus()
+            Return
+        End If
+
+        ' Validasi tambahan: pastikan nama hanya mengandung huruf dan spasi
+        If Not inputNama.All(Function(c) Char.IsLetter(c) OrElse Char.IsWhiteSpace(c)) Then
+            MessageBox.Show("Nama hanya boleh berisi huruf dan spasi (tanpa angka atau simbol).", "Peringatan",
                             MessageBoxButtons.OK, MessageBoxIcon.Warning)
             TextBoxNama.Focus()
             Return
@@ -23,7 +33,7 @@ Public Class FormLogin
             Return
         End If
 
-        namaSiswa = TextBoxNama.Text.Trim()
+        namaSiswa = inputNama
         kelas = ComboBoxKelas.SelectedItem.ToString()
 
         Dim formMenu As New FormMenu()
@@ -41,4 +51,7 @@ Public Class FormLogin
         If Not pindah AndAlso e.CloseReason = CloseReason.UserClosing Then Application.Exit()
     End Sub
 
+    Private Sub LabelJudul_Click(sender As Object, e As EventArgs) Handles LabelJudul.Click
+
+    End Sub
 End Class

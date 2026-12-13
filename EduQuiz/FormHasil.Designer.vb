@@ -17,393 +17,434 @@ Partial Class FormHasil
 
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container()
-        Me.TabControlHasil = New System.Windows.Forms.TabControl()
-        Me.TabPageSkor = New System.Windows.Forms.TabPage()
-        Me.TabPageRekap = New System.Windows.Forms.TabPage()
-        Me.LabelNilaiCaption = New System.Windows.Forms.Label()
-        Me.LabelNilai = New System.Windows.Forms.Label()
-        Me.LabelGrade = New System.Windows.Forms.Label()
-        Me.LabelStatus = New System.Windows.Forms.Label()
-        Me.LabelKKM = New System.Windows.Forms.Label()
-        Me.PanelGarisTegak = New System.Windows.Forms.Panel()
-        Me.LabelCapNama = New System.Windows.Forms.Label()
-        Me.LabelIsiNama = New System.Windows.Forms.Label()
-        Me.PanelGarisDetail1 = New System.Windows.Forms.Panel()
-        Me.LabelCapKelas = New System.Windows.Forms.Label()
-        Me.LabelIsiKelas = New System.Windows.Forms.Label()
-        Me.PanelGarisDetail2 = New System.Windows.Forms.Panel()
-        Me.LabelCapMapel = New System.Windows.Forms.Label()
-        Me.LabelIsiMapel = New System.Windows.Forms.Label()
-        Me.PanelGarisDetail3 = New System.Windows.Forms.Panel()
-        Me.LabelCapBenar = New System.Windows.Forms.Label()
-        Me.LabelIsiBenar = New System.Windows.Forms.Label()
-        Me.PanelGarisDetail4 = New System.Windows.Forms.Panel()
-        Me.LabelCapSalah = New System.Windows.Forms.Label()
-        Me.LabelIsiSalah = New System.Windows.Forms.Label()
-        Me.PanelGarisDetail5 = New System.Windows.Forms.Panel()
-        Me.LabelCapPersen = New System.Windows.Forms.Label()
-        Me.LabelIsiPersen = New System.Windows.Forms.Label()
-        Me.ListBoxRekap = New System.Windows.Forms.ListBox()
-        Me.ButtonKembali = New System.Windows.Forms.Button()
-        Me.ButtonUlangi = New System.Windows.Forms.Button()
-        Me.StatusStripInfo = New System.Windows.Forms.StatusStrip()
-        Me.StatusLabelPesan = New System.Windows.Forms.ToolStripStatusLabel()
-        Me.StatusLabelSiswa = New System.Windows.Forms.ToolStripStatusLabel()
-        Me.SuspendLayout()
-        '
-        'TabControlHasil
-        '
-        Me.TabControlHasil.Name = "TabControlHasil"
-        Me.TabControlHasil.Location = New System.Drawing.Point(22, 15)
-        Me.TabControlHasil.Size = New System.Drawing.Size(526, 200)
-        Me.TabControlHasil.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'TabPageSkor
-        '
-        Me.TabPageSkor.Name = "TabPageSkor"
-        Me.TabPageSkor.Text = "Skor"
-        Me.TabPageSkor.BackColor = System.Drawing.Color.FromArgb(253, 253, 253)
-        Me.TabPageSkor.Padding = New System.Windows.Forms.Padding(3)
-        '
-        'TabPageRekap
-        '
-        Me.TabPageRekap.Name = "TabPageRekap"
-        Me.TabPageRekap.Text = "Rekap Jawaban"
-        Me.TabPageRekap.BackColor = System.Drawing.Color.FromArgb(253, 253, 253)
-        Me.TabPageRekap.Padding = New System.Windows.Forms.Padding(3)
-        '
-        'LabelNilaiCaption
-        '
-        Me.LabelNilaiCaption.Name = "LabelNilaiCaption"
-        Me.LabelNilaiCaption.AutoSize = True
-        Me.LabelNilaiCaption.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNilaiCaption.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelNilaiCaption.Location = New System.Drawing.Point(20, 14)
-        Me.LabelNilaiCaption.Text = "Nilai Akhir"
-        '
-        'LabelNilai
-        '
-        Me.LabelNilai.Name = "LabelNilai"
-        Me.LabelNilai.AutoSize = True
-        Me.LabelNilai.BackColor = System.Drawing.Color.Transparent
-        Me.LabelNilai.ForeColor = System.Drawing.Color.FromArgb(0, 103, 192)
-        Me.LabelNilai.Location = New System.Drawing.Point(18, 27)
-        Me.LabelNilai.Text = "0"
-        Me.LabelNilai.Font = New System.Drawing.Font("Segoe UI", 64!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelGrade
-        '
-        Me.LabelGrade.Name = "LabelGrade"
-        Me.LabelGrade.AutoSize = False
-        Me.LabelGrade.BackColor = System.Drawing.Color.FromArgb(220, 235, 250)
-        Me.LabelGrade.ForeColor = System.Drawing.Color.FromArgb(10, 79, 150)
-        Me.LabelGrade.Font = New System.Drawing.Font("Segoe UI", 10.5!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.LabelGrade.Location = New System.Drawing.Point(20, 101)
-        Me.LabelGrade.Size = New System.Drawing.Size(55, 17)
-        Me.LabelGrade.Text = "Grade -"
-        Me.LabelGrade.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
-        '
-        'LabelStatus
-        '
-        Me.LabelStatus.Name = "LabelStatus"
-        Me.LabelStatus.AutoSize = False
-        Me.LabelStatus.BackColor = System.Drawing.Color.FromArgb(223, 243, 223)
-        Me.LabelStatus.ForeColor = System.Drawing.Color.FromArgb(11, 106, 11)
-        Me.LabelStatus.Font = New System.Drawing.Font("Segoe UI", 10.5!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.LabelStatus.Location = New System.Drawing.Point(81, 101)
-        Me.LabelStatus.Size = New System.Drawing.Size(49, 17)
-        Me.LabelStatus.Text = "LULUS"
-        Me.LabelStatus.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
-        '
-        'LabelKKM
-        '
-        Me.LabelKKM.Name = "LabelKKM"
-        Me.LabelKKM.AutoSize = True
-        Me.LabelKKM.BackColor = System.Drawing.Color.Transparent
-        Me.LabelKKM.ForeColor = System.Drawing.Color.FromArgb(95, 95, 95)
-        Me.LabelKKM.Location = New System.Drawing.Point(20, 124)
-        Me.LabelKKM.Text = "KKM: 75"
-        Me.LabelKKM.Font = New System.Drawing.Font("Segoe UI", 10!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'PanelGarisTegak
-        '
-        Me.PanelGarisTegak.Name = "PanelGarisTegak"
-        Me.PanelGarisTegak.BackColor = System.Drawing.Color.FromArgb(227, 227, 227)
-        Me.PanelGarisTegak.Location = New System.Drawing.Point(202, 16)
-        Me.PanelGarisTegak.Size = New System.Drawing.Size(1, 140)
-        '
-        'LabelCapNama
-        '
-        Me.LabelCapNama.Name = "LabelCapNama"
-        Me.LabelCapNama.AutoSize = True
-        Me.LabelCapNama.BackColor = System.Drawing.Color.Transparent
-        Me.LabelCapNama.ForeColor = System.Drawing.Color.FromArgb(68, 68, 68)
-        Me.LabelCapNama.Location = New System.Drawing.Point(223, 21)
-        Me.LabelCapNama.Text = "Nama"
-        '
-        'LabelIsiNama
-        '
-        Me.LabelIsiNama.Name = "LabelIsiNama"
-        Me.LabelIsiNama.AutoSize = False
-        Me.LabelIsiNama.BackColor = System.Drawing.Color.Transparent
-        Me.LabelIsiNama.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelIsiNama.Location = New System.Drawing.Point(352, 21)
-        Me.LabelIsiNama.Text = "-"
-        Me.LabelIsiNama.Size = New System.Drawing.Size(150, 15)
-        Me.LabelIsiNama.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'PanelGarisDetail1
-        '
-        Me.PanelGarisDetail1.Name = "PanelGarisDetail1"
-        Me.PanelGarisDetail1.BackColor = System.Drawing.Color.FromArgb(227, 227, 227)
-        Me.PanelGarisDetail1.Location = New System.Drawing.Point(223, 39)
-        Me.PanelGarisDetail1.Size = New System.Drawing.Size(279, 1)
-        '
-        'LabelCapKelas
-        '
-        Me.LabelCapKelas.Name = "LabelCapKelas"
-        Me.LabelCapKelas.AutoSize = True
-        Me.LabelCapKelas.BackColor = System.Drawing.Color.Transparent
-        Me.LabelCapKelas.ForeColor = System.Drawing.Color.FromArgb(68, 68, 68)
-        Me.LabelCapKelas.Location = New System.Drawing.Point(223, 44)
-        Me.LabelCapKelas.Text = "Kelas"
-        '
-        'LabelIsiKelas
-        '
-        Me.LabelIsiKelas.Name = "LabelIsiKelas"
-        Me.LabelIsiKelas.AutoSize = False
-        Me.LabelIsiKelas.BackColor = System.Drawing.Color.Transparent
-        Me.LabelIsiKelas.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelIsiKelas.Location = New System.Drawing.Point(352, 44)
-        Me.LabelIsiKelas.Text = "-"
-        Me.LabelIsiKelas.Size = New System.Drawing.Size(150, 15)
-        Me.LabelIsiKelas.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'PanelGarisDetail2
-        '
-        Me.PanelGarisDetail2.Name = "PanelGarisDetail2"
-        Me.PanelGarisDetail2.BackColor = System.Drawing.Color.FromArgb(227, 227, 227)
-        Me.PanelGarisDetail2.Location = New System.Drawing.Point(223, 63)
-        Me.PanelGarisDetail2.Size = New System.Drawing.Size(279, 1)
-        '
-        'LabelCapMapel
-        '
-        Me.LabelCapMapel.Name = "LabelCapMapel"
-        Me.LabelCapMapel.AutoSize = True
-        Me.LabelCapMapel.BackColor = System.Drawing.Color.Transparent
-        Me.LabelCapMapel.ForeColor = System.Drawing.Color.FromArgb(68, 68, 68)
-        Me.LabelCapMapel.Location = New System.Drawing.Point(223, 67)
-        Me.LabelCapMapel.Text = "Mata pelajaran"
-        '
-        'LabelIsiMapel
-        '
-        Me.LabelIsiMapel.Name = "LabelIsiMapel"
-        Me.LabelIsiMapel.AutoSize = False
-        Me.LabelIsiMapel.BackColor = System.Drawing.Color.Transparent
-        Me.LabelIsiMapel.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelIsiMapel.Location = New System.Drawing.Point(352, 67)
-        Me.LabelIsiMapel.Text = "-"
-        Me.LabelIsiMapel.Size = New System.Drawing.Size(150, 15)
-        Me.LabelIsiMapel.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'PanelGarisDetail3
-        '
-        Me.PanelGarisDetail3.Name = "PanelGarisDetail3"
-        Me.PanelGarisDetail3.BackColor = System.Drawing.Color.FromArgb(227, 227, 227)
-        Me.PanelGarisDetail3.Location = New System.Drawing.Point(223, 86)
-        Me.PanelGarisDetail3.Size = New System.Drawing.Size(279, 1)
-        '
-        'LabelCapBenar
-        '
-        Me.LabelCapBenar.Name = "LabelCapBenar"
-        Me.LabelCapBenar.AutoSize = True
-        Me.LabelCapBenar.BackColor = System.Drawing.Color.Transparent
-        Me.LabelCapBenar.ForeColor = System.Drawing.Color.FromArgb(68, 68, 68)
-        Me.LabelCapBenar.Location = New System.Drawing.Point(223, 91)
-        Me.LabelCapBenar.Text = "Jawaban benar"
-        '
-        'LabelIsiBenar
-        '
-        Me.LabelIsiBenar.Name = "LabelIsiBenar"
-        Me.LabelIsiBenar.AutoSize = False
-        Me.LabelIsiBenar.BackColor = System.Drawing.Color.Transparent
-        Me.LabelIsiBenar.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelIsiBenar.Location = New System.Drawing.Point(352, 91)
-        Me.LabelIsiBenar.Text = "-"
-        Me.LabelIsiBenar.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.LabelIsiBenar.Size = New System.Drawing.Size(150, 15)
-        Me.LabelIsiBenar.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'PanelGarisDetail4
-        '
-        Me.PanelGarisDetail4.Name = "PanelGarisDetail4"
-        Me.PanelGarisDetail4.BackColor = System.Drawing.Color.FromArgb(227, 227, 227)
-        Me.PanelGarisDetail4.Location = New System.Drawing.Point(223, 110)
-        Me.PanelGarisDetail4.Size = New System.Drawing.Size(279, 1)
-        '
-        'LabelCapSalah
-        '
-        Me.LabelCapSalah.Name = "LabelCapSalah"
-        Me.LabelCapSalah.AutoSize = True
-        Me.LabelCapSalah.BackColor = System.Drawing.Color.Transparent
-        Me.LabelCapSalah.ForeColor = System.Drawing.Color.FromArgb(68, 68, 68)
-        Me.LabelCapSalah.Location = New System.Drawing.Point(223, 114)
-        Me.LabelCapSalah.Text = "Jawaban salah"
-        '
-        'LabelIsiSalah
-        '
-        Me.LabelIsiSalah.Name = "LabelIsiSalah"
-        Me.LabelIsiSalah.AutoSize = False
-        Me.LabelIsiSalah.BackColor = System.Drawing.Color.Transparent
-        Me.LabelIsiSalah.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelIsiSalah.Location = New System.Drawing.Point(352, 114)
-        Me.LabelIsiSalah.Text = "-"
-        Me.LabelIsiSalah.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.LabelIsiSalah.Size = New System.Drawing.Size(150, 15)
-        Me.LabelIsiSalah.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'PanelGarisDetail5
-        '
-        Me.PanelGarisDetail5.Name = "PanelGarisDetail5"
-        Me.PanelGarisDetail5.BackColor = System.Drawing.Color.FromArgb(227, 227, 227)
-        Me.PanelGarisDetail5.Location = New System.Drawing.Point(223, 133)
-        Me.PanelGarisDetail5.Size = New System.Drawing.Size(279, 1)
-        '
-        'LabelCapPersen
-        '
-        Me.LabelCapPersen.Name = "LabelCapPersen"
-        Me.LabelCapPersen.AutoSize = True
-        Me.LabelCapPersen.BackColor = System.Drawing.Color.Transparent
-        Me.LabelCapPersen.ForeColor = System.Drawing.Color.FromArgb(68, 68, 68)
-        Me.LabelCapPersen.Location = New System.Drawing.Point(223, 137)
-        Me.LabelCapPersen.Text = "Persentase benar"
-        '
-        'LabelIsiPersen
-        '
-        Me.LabelIsiPersen.Name = "LabelIsiPersen"
-        Me.LabelIsiPersen.AutoSize = False
-        Me.LabelIsiPersen.BackColor = System.Drawing.Color.Transparent
-        Me.LabelIsiPersen.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.LabelIsiPersen.Location = New System.Drawing.Point(352, 137)
-        Me.LabelIsiPersen.Text = "-"
-        Me.LabelIsiPersen.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.LabelIsiPersen.Size = New System.Drawing.Size(150, 15)
-        Me.LabelIsiPersen.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'ListBoxRekap
-        '
-        Me.ListBoxRekap.Name = "ListBoxRekap"
-        Me.ListBoxRekap.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.ListBoxRekap.Font = New System.Drawing.Font("Segoe UI", 11.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        Me.ListBoxRekap.FormattingEnabled = True
-        Me.ListBoxRekap.ItemHeight = 17
-        Me.ListBoxRekap.Location = New System.Drawing.Point(8, 8)
-        Me.ListBoxRekap.Size = New System.Drawing.Size(494, 148)
-        Me.ListBoxRekap.IntegralHeight = False
-        '
-        'ButtonKembali
-        '
-        Me.ButtonKembali.Name = "ButtonKembali"
-        Me.ButtonKembali.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.ButtonKembali.Location = New System.Drawing.Point(342, 322)
-        Me.ButtonKembali.Size = New System.Drawing.Size(110, 23)
-        Me.ButtonKembali.Text = "Kembali ke Menu"
-        Me.ButtonKembali.UseVisualStyleBackColor = False
-        Me.ButtonKembali.Cursor = System.Windows.Forms.Cursors.Default
-        Me.ButtonKembali.BackColor = System.Drawing.Color.FromArgb(253, 253, 253)
-        Me.ButtonKembali.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.ButtonKembali.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(189, 189, 189)
-        Me.ButtonKembali.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(240, 240, 240)
-        Me.ButtonKembali.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(228, 228, 228)
-        '
-        'ButtonUlangi
-        '
-        Me.ButtonUlangi.Name = "ButtonUlangi"
-        Me.ButtonUlangi.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.ButtonUlangi.Location = New System.Drawing.Point(458, 322)
-        Me.ButtonUlangi.Size = New System.Drawing.Size(90, 23)
-        Me.ButtonUlangi.Text = "Ulangi Kuis"
-        Me.ButtonUlangi.UseVisualStyleBackColor = False
-        Me.ButtonUlangi.Cursor = System.Windows.Forms.Cursors.Default
-        Me.ButtonUlangi.BackColor = System.Drawing.Color.FromArgb(0, 103, 192)
-        Me.ButtonUlangi.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.ButtonUlangi.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        Me.ButtonUlangi.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(0, 90, 158)
-        Me.ButtonUlangi.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(26, 120, 201)
-        Me.ButtonUlangi.FlatAppearance.MouseDownBackColor = System.Drawing.Color.FromArgb(0, 90, 158)
-        '
-        'StatusStripInfo
-        '
-        Me.StatusStripInfo.Name = "StatusStripInfo"
-        Me.StatusStripInfo.BackColor = System.Drawing.Color.FromArgb(237, 237, 237)
-        Me.StatusStripInfo.Dock = System.Windows.Forms.DockStyle.Bottom
-        Me.StatusStripInfo.Font = New System.Drawing.Font("Segoe UI", 10.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        Me.StatusStripInfo.SizingGrip = False
-        Me.StatusStripInfo.Location = New System.Drawing.Point(0, 0)
-        Me.StatusStripInfo.Size = New System.Drawing.Size(100, 19)
-        '
-        'StatusLabelPesan
-        '
-        Me.StatusLabelPesan.Name = "StatusLabelPesan"
-        Me.StatusLabelPesan.Spring = True
-        Me.StatusLabelPesan.Text = ""
-        Me.StatusLabelPesan.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.StatusLabelPesan.ForeColor = System.Drawing.Color.FromArgb(51, 51, 51)
-        '
-        'StatusLabelSiswa
-        '
-        Me.StatusLabelSiswa.Name = "StatusLabelSiswa"
-        Me.StatusLabelSiswa.Text = ""
-        Me.StatusLabelSiswa.ForeColor = System.Drawing.Color.FromArgb(51, 51, 51)
-        '
-        'FormHasil
-        '
-        Me.Name = "FormHasil"
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(96!, 96!)
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi
-        Me.BackColor = System.Drawing.Color.FromArgb(249, 249, 249)
-        Me.ClientSize = New System.Drawing.Size(570, 380)
-        Me.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        Me.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle
-        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "EduQuiz - Hasil Kuis"
-        Me.MaximizeBox = False
-        Me.Controls.Add(Me.TabControlHasil)
-        Me.TabControlHasil.TabPages.Add(Me.TabPageSkor)
-        Me.TabControlHasil.TabPages.Add(Me.TabPageRekap)
-        Me.TabPageSkor.Controls.Add(Me.LabelNilaiCaption)
-        Me.TabPageSkor.Controls.Add(Me.LabelNilai)
-        Me.TabPageSkor.Controls.Add(Me.LabelGrade)
-        Me.TabPageSkor.Controls.Add(Me.LabelStatus)
-        Me.TabPageSkor.Controls.Add(Me.LabelKKM)
-        Me.TabPageSkor.Controls.Add(Me.PanelGarisTegak)
-        Me.TabPageSkor.Controls.Add(Me.LabelCapNama)
-        Me.TabPageSkor.Controls.Add(Me.LabelIsiNama)
-        Me.TabPageSkor.Controls.Add(Me.PanelGarisDetail1)
-        Me.TabPageSkor.Controls.Add(Me.LabelCapKelas)
-        Me.TabPageSkor.Controls.Add(Me.LabelIsiKelas)
-        Me.TabPageSkor.Controls.Add(Me.PanelGarisDetail2)
-        Me.TabPageSkor.Controls.Add(Me.LabelCapMapel)
-        Me.TabPageSkor.Controls.Add(Me.LabelIsiMapel)
-        Me.TabPageSkor.Controls.Add(Me.PanelGarisDetail3)
-        Me.TabPageSkor.Controls.Add(Me.LabelCapBenar)
-        Me.TabPageSkor.Controls.Add(Me.LabelIsiBenar)
-        Me.TabPageSkor.Controls.Add(Me.PanelGarisDetail4)
-        Me.TabPageSkor.Controls.Add(Me.LabelCapSalah)
-        Me.TabPageSkor.Controls.Add(Me.LabelIsiSalah)
-        Me.TabPageSkor.Controls.Add(Me.PanelGarisDetail5)
-        Me.TabPageSkor.Controls.Add(Me.LabelCapPersen)
-        Me.TabPageSkor.Controls.Add(Me.LabelIsiPersen)
-        Me.TabPageRekap.Controls.Add(Me.ListBoxRekap)
-        Me.Controls.Add(Me.ButtonKembali)
-        Me.Controls.Add(Me.ButtonUlangi)
-        Me.Controls.Add(Me.StatusStripInfo)
-        Me.StatusStripInfo.Items.Add(Me.StatusLabelPesan)
-        Me.StatusStripInfo.Items.Add(Me.StatusLabelSiswa)
-        Me.ResumeLayout(False)
-        Me.PerformLayout()
+        TabControlHasil = New TabControl()
+        TabPageSkor = New TabPage()
+        LabelNilaiCaption = New Label()
+        LabelNilai = New Label()
+        LabelGrade = New Label()
+        LabelStatus = New Label()
+        LabelKKM = New Label()
+        PanelGarisTegak = New Panel()
+        LabelCapNama = New Label()
+        LabelIsiNama = New Label()
+        PanelGarisDetail1 = New Panel()
+        LabelCapKelas = New Label()
+        LabelIsiKelas = New Label()
+        PanelGarisDetail2 = New Panel()
+        LabelCapMapel = New Label()
+        LabelIsiMapel = New Label()
+        PanelGarisDetail3 = New Panel()
+        LabelCapBenar = New Label()
+        LabelIsiBenar = New Label()
+        PanelGarisDetail4 = New Panel()
+        LabelCapSalah = New Label()
+        LabelIsiSalah = New Label()
+        PanelGarisDetail5 = New Panel()
+        LabelCapPersen = New Label()
+        LabelIsiPersen = New Label()
+        TabPageRekap = New TabPage()
+        ListBoxRekap = New ListBox()
+        ButtonKembali = New Button()
+        ButtonUlangi = New Button()
+        StatusStripInfo = New StatusStrip()
+        StatusLabelPesan = New ToolStripStatusLabel()
+        StatusLabelSiswa = New ToolStripStatusLabel()
+        TabControlHasil.SuspendLayout()
+        TabPageSkor.SuspendLayout()
+        TabPageRekap.SuspendLayout()
+        StatusStripInfo.SuspendLayout()
+        SuspendLayout()
+        ' 
+        ' TabControlHasil
+        ' 
+        TabControlHasil.Controls.Add(TabPageSkor)
+        TabControlHasil.Controls.Add(TabPageRekap)
+        TabControlHasil.Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel)
+        TabControlHasil.Location = New Point(22, 15)
+        TabControlHasil.Name = "TabControlHasil"
+        TabControlHasil.SelectedIndex = 0
+        TabControlHasil.Size = New Size(526, 200)
+        TabControlHasil.TabIndex = 0
+        ' 
+        ' TabPageSkor
+        ' 
+        TabPageSkor.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(253))
+        TabPageSkor.Controls.Add(LabelNilaiCaption)
+        TabPageSkor.Controls.Add(LabelNilai)
+        TabPageSkor.Controls.Add(LabelGrade)
+        TabPageSkor.Controls.Add(LabelStatus)
+        TabPageSkor.Controls.Add(LabelKKM)
+        TabPageSkor.Controls.Add(PanelGarisTegak)
+        TabPageSkor.Controls.Add(LabelCapNama)
+        TabPageSkor.Controls.Add(LabelIsiNama)
+        TabPageSkor.Controls.Add(PanelGarisDetail1)
+        TabPageSkor.Controls.Add(LabelCapKelas)
+        TabPageSkor.Controls.Add(LabelIsiKelas)
+        TabPageSkor.Controls.Add(PanelGarisDetail2)
+        TabPageSkor.Controls.Add(LabelCapMapel)
+        TabPageSkor.Controls.Add(LabelIsiMapel)
+        TabPageSkor.Controls.Add(PanelGarisDetail3)
+        TabPageSkor.Controls.Add(LabelCapBenar)
+        TabPageSkor.Controls.Add(LabelIsiBenar)
+        TabPageSkor.Controls.Add(PanelGarisDetail4)
+        TabPageSkor.Controls.Add(LabelCapSalah)
+        TabPageSkor.Controls.Add(LabelIsiSalah)
+        TabPageSkor.Controls.Add(PanelGarisDetail5)
+        TabPageSkor.Controls.Add(LabelCapPersen)
+        TabPageSkor.Controls.Add(LabelIsiPersen)
+        TabPageSkor.Location = New Point(4, 22)
+        TabPageSkor.Name = "TabPageSkor"
+        TabPageSkor.Padding = New Padding(3)
+        TabPageSkor.Size = New Size(518, 174)
+        TabPageSkor.TabIndex = 0
+        TabPageSkor.Text = "Skor"
+        ' 
+        ' LabelNilaiCaption
+        ' 
+        LabelNilaiCaption.AutoSize = True
+        LabelNilaiCaption.BackColor = Color.Transparent
+        LabelNilaiCaption.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelNilaiCaption.Location = New Point(20, 14)
+        LabelNilaiCaption.Name = "LabelNilaiCaption"
+        LabelNilaiCaption.Size = New Size(60, 13)
+        LabelNilaiCaption.TabIndex = 0
+        LabelNilaiCaption.Text = "Nilai Akhir"
+        ' 
+        ' LabelNilai
+        ' 
+        LabelNilai.AutoSize = True
+        LabelNilai.BackColor = Color.Transparent
+        LabelNilai.Font = New Font("Segoe UI", 64F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelNilai.ForeColor = Color.FromArgb(CByte(0), CByte(103), CByte(192))
+        LabelNilai.Location = New Point(18, 27)
+        LabelNilai.Name = "LabelNilai"
+        LabelNilai.Size = New Size(74, 86)
+        LabelNilai.TabIndex = 1
+        LabelNilai.Text = "0"
+        ' 
+        ' LabelGrade
+        ' 
+        LabelGrade.BackColor = Color.FromArgb(CByte(220), CByte(235), CByte(250))
+        LabelGrade.Font = New Font("Segoe UI", 10.5F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelGrade.ForeColor = Color.FromArgb(CByte(10), CByte(79), CByte(150))
+        LabelGrade.Location = New Point(18, 117)
+        LabelGrade.Name = "LabelGrade"
+        LabelGrade.Size = New Size(55, 17)
+        LabelGrade.TabIndex = 2
+        LabelGrade.Text = "Grade -"
+        LabelGrade.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' LabelStatus
+        ' 
+        LabelStatus.BackColor = Color.FromArgb(CByte(223), CByte(243), CByte(223))
+        LabelStatus.Font = New Font("Segoe UI", 10.5F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelStatus.ForeColor = Color.FromArgb(CByte(11), CByte(106), CByte(11))
+        LabelStatus.Location = New Point(79, 117)
+        LabelStatus.Name = "LabelStatus"
+        LabelStatus.Size = New Size(49, 17)
+        LabelStatus.TabIndex = 3
+        LabelStatus.Text = "LULUS"
+        LabelStatus.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' LabelKKM
+        ' 
+        LabelKKM.AutoSize = True
+        LabelKKM.BackColor = Color.Transparent
+        LabelKKM.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Pixel)
+        LabelKKM.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
+        LabelKKM.Location = New Point(18, 144)
+        LabelKKM.Name = "LabelKKM"
+        LabelKKM.Size = New Size(41, 12)
+        LabelKKM.TabIndex = 4
+        LabelKKM.Text = "KKM: 75"
+        ' 
+        ' PanelGarisTegak
+        ' 
+        PanelGarisTegak.BackColor = Color.FromArgb(CByte(227), CByte(227), CByte(227))
+        PanelGarisTegak.Location = New Point(202, 16)
+        PanelGarisTegak.Name = "PanelGarisTegak"
+        PanelGarisTegak.Size = New Size(1, 140)
+        PanelGarisTegak.TabIndex = 5
+        ' 
+        ' LabelCapNama
+        ' 
+        LabelCapNama.AutoSize = True
+        LabelCapNama.BackColor = Color.Transparent
+        LabelCapNama.ForeColor = Color.FromArgb(CByte(68), CByte(68), CByte(68))
+        LabelCapNama.Location = New Point(223, 21)
+        LabelCapNama.Name = "LabelCapNama"
+        LabelCapNama.Size = New Size(36, 13)
+        LabelCapNama.TabIndex = 6
+        LabelCapNama.Text = "Nama"
+        ' 
+        ' LabelIsiNama
+        ' 
+        LabelIsiNama.BackColor = Color.Transparent
+        LabelIsiNama.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelIsiNama.Location = New Point(352, 21)
+        LabelIsiNama.Name = "LabelIsiNama"
+        LabelIsiNama.Size = New Size(150, 15)
+        LabelIsiNama.TabIndex = 7
+        LabelIsiNama.Text = "-"
+        LabelIsiNama.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' PanelGarisDetail1
+        ' 
+        PanelGarisDetail1.BackColor = Color.FromArgb(CByte(227), CByte(227), CByte(227))
+        PanelGarisDetail1.Location = New Point(223, 39)
+        PanelGarisDetail1.Name = "PanelGarisDetail1"
+        PanelGarisDetail1.Size = New Size(279, 1)
+        PanelGarisDetail1.TabIndex = 8
+        ' 
+        ' LabelCapKelas
+        ' 
+        LabelCapKelas.AutoSize = True
+        LabelCapKelas.BackColor = Color.Transparent
+        LabelCapKelas.ForeColor = Color.FromArgb(CByte(68), CByte(68), CByte(68))
+        LabelCapKelas.Location = New Point(223, 44)
+        LabelCapKelas.Name = "LabelCapKelas"
+        LabelCapKelas.Size = New Size(33, 13)
+        LabelCapKelas.TabIndex = 9
+        LabelCapKelas.Text = "Kelas"
+        ' 
+        ' LabelIsiKelas
+        ' 
+        LabelIsiKelas.BackColor = Color.Transparent
+        LabelIsiKelas.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelIsiKelas.Location = New Point(352, 44)
+        LabelIsiKelas.Name = "LabelIsiKelas"
+        LabelIsiKelas.Size = New Size(150, 15)
+        LabelIsiKelas.TabIndex = 10
+        LabelIsiKelas.Text = "-"
+        LabelIsiKelas.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' PanelGarisDetail2
+        ' 
+        PanelGarisDetail2.BackColor = Color.FromArgb(CByte(227), CByte(227), CByte(227))
+        PanelGarisDetail2.Location = New Point(223, 63)
+        PanelGarisDetail2.Name = "PanelGarisDetail2"
+        PanelGarisDetail2.Size = New Size(279, 1)
+        PanelGarisDetail2.TabIndex = 11
+        ' 
+        ' LabelCapMapel
+        ' 
+        LabelCapMapel.AutoSize = True
+        LabelCapMapel.BackColor = Color.Transparent
+        LabelCapMapel.ForeColor = Color.FromArgb(CByte(68), CByte(68), CByte(68))
+        LabelCapMapel.Location = New Point(223, 67)
+        LabelCapMapel.Name = "LabelCapMapel"
+        LabelCapMapel.Size = New Size(84, 13)
+        LabelCapMapel.TabIndex = 12
+        LabelCapMapel.Text = "Mata pelajaran"
+        ' 
+        ' LabelIsiMapel
+        ' 
+        LabelIsiMapel.BackColor = Color.Transparent
+        LabelIsiMapel.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelIsiMapel.Location = New Point(352, 67)
+        LabelIsiMapel.Name = "LabelIsiMapel"
+        LabelIsiMapel.Size = New Size(150, 15)
+        LabelIsiMapel.TabIndex = 13
+        LabelIsiMapel.Text = "-"
+        LabelIsiMapel.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' PanelGarisDetail3
+        ' 
+        PanelGarisDetail3.BackColor = Color.FromArgb(CByte(227), CByte(227), CByte(227))
+        PanelGarisDetail3.Location = New Point(223, 86)
+        PanelGarisDetail3.Name = "PanelGarisDetail3"
+        PanelGarisDetail3.Size = New Size(279, 1)
+        PanelGarisDetail3.TabIndex = 14
+        ' 
+        ' LabelCapBenar
+        ' 
+        LabelCapBenar.AutoSize = True
+        LabelCapBenar.BackColor = Color.Transparent
+        LabelCapBenar.ForeColor = Color.FromArgb(CByte(68), CByte(68), CByte(68))
+        LabelCapBenar.Location = New Point(223, 91)
+        LabelCapBenar.Name = "LabelCapBenar"
+        LabelCapBenar.Size = New Size(85, 13)
+        LabelCapBenar.TabIndex = 15
+        LabelCapBenar.Text = "Jawaban benar"
+        ' 
+        ' LabelIsiBenar
+        ' 
+        LabelIsiBenar.BackColor = Color.Transparent
+        LabelIsiBenar.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelIsiBenar.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelIsiBenar.Location = New Point(352, 91)
+        LabelIsiBenar.Name = "LabelIsiBenar"
+        LabelIsiBenar.Size = New Size(150, 15)
+        LabelIsiBenar.TabIndex = 16
+        LabelIsiBenar.Text = "-"
+        LabelIsiBenar.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' PanelGarisDetail4
+        ' 
+        PanelGarisDetail4.BackColor = Color.FromArgb(CByte(227), CByte(227), CByte(227))
+        PanelGarisDetail4.Location = New Point(223, 110)
+        PanelGarisDetail4.Name = "PanelGarisDetail4"
+        PanelGarisDetail4.Size = New Size(279, 1)
+        PanelGarisDetail4.TabIndex = 17
+        ' 
+        ' LabelCapSalah
+        ' 
+        LabelCapSalah.AutoSize = True
+        LabelCapSalah.BackColor = Color.Transparent
+        LabelCapSalah.ForeColor = Color.FromArgb(CByte(68), CByte(68), CByte(68))
+        LabelCapSalah.Location = New Point(223, 114)
+        LabelCapSalah.Name = "LabelCapSalah"
+        LabelCapSalah.Size = New Size(82, 13)
+        LabelCapSalah.TabIndex = 18
+        LabelCapSalah.Text = "Jawaban salah"
+        ' 
+        ' LabelIsiSalah
+        ' 
+        LabelIsiSalah.BackColor = Color.Transparent
+        LabelIsiSalah.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelIsiSalah.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelIsiSalah.Location = New Point(352, 114)
+        LabelIsiSalah.Name = "LabelIsiSalah"
+        LabelIsiSalah.Size = New Size(150, 15)
+        LabelIsiSalah.TabIndex = 19
+        LabelIsiSalah.Text = "-"
+        LabelIsiSalah.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' PanelGarisDetail5
+        ' 
+        PanelGarisDetail5.BackColor = Color.FromArgb(CByte(227), CByte(227), CByte(227))
+        PanelGarisDetail5.Location = New Point(223, 133)
+        PanelGarisDetail5.Name = "PanelGarisDetail5"
+        PanelGarisDetail5.Size = New Size(279, 1)
+        PanelGarisDetail5.TabIndex = 20
+        ' 
+        ' LabelCapPersen
+        ' 
+        LabelCapPersen.AutoSize = True
+        LabelCapPersen.BackColor = Color.Transparent
+        LabelCapPersen.ForeColor = Color.FromArgb(CByte(68), CByte(68), CByte(68))
+        LabelCapPersen.Location = New Point(223, 137)
+        LabelCapPersen.Name = "LabelCapPersen"
+        LabelCapPersen.Size = New Size(95, 13)
+        LabelCapPersen.TabIndex = 21
+        LabelCapPersen.Text = "Persentase benar"
+        ' 
+        ' LabelIsiPersen
+        ' 
+        LabelIsiPersen.BackColor = Color.Transparent
+        LabelIsiPersen.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelIsiPersen.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        LabelIsiPersen.Location = New Point(352, 137)
+        LabelIsiPersen.Name = "LabelIsiPersen"
+        LabelIsiPersen.Size = New Size(150, 15)
+        LabelIsiPersen.TabIndex = 22
+        LabelIsiPersen.Text = "-"
+        LabelIsiPersen.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' TabPageRekap
+        ' 
+        TabPageRekap.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(253))
+        TabPageRekap.Controls.Add(ListBoxRekap)
+        TabPageRekap.Location = New Point(4, 22)
+        TabPageRekap.Name = "TabPageRekap"
+        TabPageRekap.Padding = New Padding(3)
+        TabPageRekap.Size = New Size(518, 174)
+        TabPageRekap.TabIndex = 1
+        TabPageRekap.Text = "Rekap Jawaban"
+        ' 
+        ' ListBoxRekap
+        ' 
+        ListBoxRekap.BorderStyle = BorderStyle.FixedSingle
+        ListBoxRekap.Font = New Font("Segoe UI", 11.5F, FontStyle.Regular, GraphicsUnit.Pixel)
+        ListBoxRekap.FormattingEnabled = True
+        ListBoxRekap.IntegralHeight = False
+        ListBoxRekap.ItemHeight = 15
+        ListBoxRekap.Location = New Point(8, 8)
+        ListBoxRekap.Name = "ListBoxRekap"
+        ListBoxRekap.Size = New Size(494, 148)
+        ListBoxRekap.TabIndex = 0
+        ' 
+        ' ButtonKembali
+        ' 
+        ButtonKembali.BackColor = Color.FromArgb(CByte(253), CByte(253), CByte(253))
+        ButtonKembali.FlatAppearance.BorderColor = Color.FromArgb(CByte(189), CByte(189), CByte(189))
+        ButtonKembali.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(228), CByte(228), CByte(228))
+        ButtonKembali.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(240), CByte(240), CByte(240))
+        ButtonKembali.FlatStyle = FlatStyle.Flat
+        ButtonKembali.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        ButtonKembali.Location = New Point(342, 322)
+        ButtonKembali.Name = "ButtonKembali"
+        ButtonKembali.Size = New Size(110, 23)
+        ButtonKembali.TabIndex = 1
+        ButtonKembali.Text = "Kembali ke Menu"
+        ButtonKembali.UseVisualStyleBackColor = False
+        ' 
+        ' ButtonUlangi
+        ' 
+        ButtonUlangi.BackColor = Color.FromArgb(CByte(0), CByte(103), CByte(192))
+        ButtonUlangi.FlatAppearance.BorderColor = Color.FromArgb(CByte(0), CByte(90), CByte(158))
+        ButtonUlangi.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(0), CByte(90), CByte(158))
+        ButtonUlangi.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(26), CByte(120), CByte(201))
+        ButtonUlangi.FlatStyle = FlatStyle.Flat
+        ButtonUlangi.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Pixel)
+        ButtonUlangi.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        ButtonUlangi.Location = New Point(458, 322)
+        ButtonUlangi.Name = "ButtonUlangi"
+        ButtonUlangi.Size = New Size(90, 23)
+        ButtonUlangi.TabIndex = 2
+        ButtonUlangi.Text = "Ulangi Kuis"
+        ButtonUlangi.UseVisualStyleBackColor = False
+        ' 
+        ' StatusStripInfo
+        ' 
+        StatusStripInfo.BackColor = Color.FromArgb(CByte(237), CByte(237), CByte(237))
+        StatusStripInfo.Font = New Font("Segoe UI", 10.5F, FontStyle.Regular, GraphicsUnit.Pixel)
+        StatusStripInfo.Items.AddRange(New ToolStripItem() {StatusLabelPesan, StatusLabelSiswa})
+        StatusStripInfo.Location = New Point(0, 358)
+        StatusStripInfo.Name = "StatusStripInfo"
+        StatusStripInfo.Size = New Size(570, 22)
+        StatusStripInfo.SizingGrip = False
+        StatusStripInfo.TabIndex = 3
+        ' 
+        ' StatusLabelPesan
+        ' 
+        StatusLabelPesan.ForeColor = Color.FromArgb(CByte(51), CByte(51), CByte(51))
+        StatusLabelPesan.Name = "StatusLabelPesan"
+        StatusLabelPesan.Size = New Size(555, 17)
+        StatusLabelPesan.Spring = True
+        StatusLabelPesan.TextAlign = ContentAlignment.MiddleLeft
+        ' 
+        ' StatusLabelSiswa
+        ' 
+        StatusLabelSiswa.ForeColor = Color.FromArgb(CByte(51), CByte(51), CByte(51))
+        StatusLabelSiswa.Name = "StatusLabelSiswa"
+        StatusLabelSiswa.Size = New Size(0, 17)
+        ' 
+        ' FormHasil
+        ' 
+        AutoScaleDimensions = New SizeF(96F, 96F)
+        AutoScaleMode = AutoScaleMode.Dpi
+        BackColor = Color.FromArgb(CByte(249), CByte(249), CByte(249))
+        ClientSize = New Size(570, 380)
+        Controls.Add(TabControlHasil)
+        Controls.Add(ButtonKembali)
+        Controls.Add(ButtonUlangi)
+        Controls.Add(StatusStripInfo)
+        Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel)
+        ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        MaximizeBox = False
+        Name = "FormHasil"
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "EduQuiz - Hasil Kuis"
+        TabControlHasil.ResumeLayout(False)
+        TabPageSkor.ResumeLayout(False)
+        TabPageSkor.PerformLayout()
+        TabPageRekap.ResumeLayout(False)
+        StatusStripInfo.ResumeLayout(False)
+        StatusStripInfo.PerformLayout()
+        ResumeLayout(False)
+        PerformLayout()
 
     End Sub
 

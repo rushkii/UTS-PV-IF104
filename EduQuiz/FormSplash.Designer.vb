@@ -17,111 +17,123 @@ Partial Class FormSplash
 
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container()
-        Me.PictureBoxLogo = New System.Windows.Forms.PictureBox()
-        Me.LabelJudul = New System.Windows.Forms.Label()
-        Me.LabelSubjudul = New System.Windows.Forms.Label()
-        Me.LabelStatus = New System.Windows.Forms.Label()
-        Me.LabelPersen = New System.Windows.Forms.Label()
-        Me.ProgressBarLoading = New BarProgress()
-        Me.LabelVersi = New System.Windows.Forms.Label()
-        Me.TimerLoading = New System.Windows.Forms.Timer(Me.components)
-        Me.SuspendLayout()
-        '
-        'PictureBoxLogo
-        '
-        Me.PictureBoxLogo.Name = "PictureBoxLogo"
-        Me.PictureBoxLogo.BackColor = System.Drawing.Color.Transparent
-        Me.PictureBoxLogo.Location = New System.Drawing.Point(33, 34)
-        Me.PictureBoxLogo.Size = New System.Drawing.Size(48, 48)
-        '
-        'LabelJudul
-        '
-        Me.LabelJudul.Name = "LabelJudul"
-        Me.LabelJudul.AutoSize = True
-        Me.LabelJudul.BackColor = System.Drawing.Color.Transparent
-        Me.LabelJudul.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.LabelJudul.Location = New System.Drawing.Point(87, 28)
-        Me.LabelJudul.Text = "EduQuiz"
-        Me.LabelJudul.Font = New System.Drawing.Font("Segoe UI", 32!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelSubjudul
-        '
-        Me.LabelSubjudul.Name = "LabelSubjudul"
-        Me.LabelSubjudul.AutoSize = True
-        Me.LabelSubjudul.BackColor = System.Drawing.Color.Transparent
-        Me.LabelSubjudul.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.LabelSubjudul.Location = New System.Drawing.Point(95, 70)
-        Me.LabelSubjudul.Text = "Aplikasi Kuis Interaktif untuk Siswa"
-        Me.LabelSubjudul.Font = New System.Drawing.Font("Segoe UI", 12!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelStatus
-        '
-        Me.LabelStatus.Name = "LabelStatus"
-        Me.LabelStatus.AutoSize = True
-        Me.LabelStatus.BackColor = System.Drawing.Color.Transparent
-        Me.LabelStatus.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.LabelStatus.Location = New System.Drawing.Point(33, 179)
-        Me.LabelStatus.Text = "Memuat bank soal..."
-        Me.LabelStatus.Font = New System.Drawing.Font("Segoe UI", 10!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'LabelPersen
-        '
-        Me.LabelPersen.Name = "LabelPersen"
-        Me.LabelPersen.AutoSize = False
-        Me.LabelPersen.BackColor = System.Drawing.Color.Transparent
-        Me.LabelPersen.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.LabelPersen.Location = New System.Drawing.Point(327, 179)
-        Me.LabelPersen.Text = "0%"
-        Me.LabelPersen.Font = New System.Drawing.Font("Segoe UI", 10!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        Me.LabelPersen.Size = New System.Drawing.Size(60, 14)
-        Me.LabelPersen.TextAlign = System.Drawing.ContentAlignment.TopRight
-        '
-        'ProgressBarLoading
-        '
-        Me.ProgressBarLoading.Name = "ProgressBarLoading"
-        Me.ProgressBarLoading.Location = New System.Drawing.Point(33, 197)
-        Me.ProgressBarLoading.Size = New System.Drawing.Size(354, 6)
-        Me.ProgressBarLoading.Maximum = 100
-        Me.ProgressBarLoading.Minimum = 0
-        Me.ProgressBarLoading.WarnaBar = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.ProgressBarLoading.WarnaTrack = System.Drawing.Color.FromArgb(0, 71, 143)
-        '
-        'LabelVersi
-        '
-        Me.LabelVersi.Name = "LabelVersi"
-        Me.LabelVersi.AutoSize = True
-        Me.LabelVersi.BackColor = System.Drawing.Color.Transparent
-        Me.LabelVersi.ForeColor = System.Drawing.Color.FromArgb(255, 255, 255)
-        Me.LabelVersi.Location = New System.Drawing.Point(33, 219)
-        Me.LabelVersi.Text = "Versi 1.0 · Kelompok [NAMA KELOMPOK] · [NAMA MATA KULIAH]"
-        Me.LabelVersi.Font = New System.Drawing.Font("Segoe UI", 10!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        '
-        'TimerLoading
-        '
-        Me.TimerLoading.Interval = 150
-        '
-        'FormSplash
-        '
-        Me.Name = "FormSplash"
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(96!, 96!)
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi
-        Me.BackColor = System.Drawing.Color.FromArgb(4, 99, 188)
-        Me.ClientSize = New System.Drawing.Size(420, 255)
-        Me.Font = New System.Drawing.Font("Segoe UI", 11!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel)
-        Me.ForeColor = System.Drawing.Color.FromArgb(26, 26, 26)
-        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
-        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "EduQuiz"
-        Me.MaximizeBox = False
-        Me.Controls.Add(Me.PictureBoxLogo)
-        Me.Controls.Add(Me.LabelJudul)
-        Me.Controls.Add(Me.LabelSubjudul)
-        Me.Controls.Add(Me.LabelStatus)
-        Me.Controls.Add(Me.LabelPersen)
-        Me.Controls.Add(Me.ProgressBarLoading)
-        Me.Controls.Add(Me.LabelVersi)
-        Me.ResumeLayout(False)
+        components = New ComponentModel.Container()
+        PictureBoxLogo = New PictureBox()
+        LabelJudul = New Label()
+        LabelSubjudul = New Label()
+        LabelStatus = New Label()
+        LabelPersen = New Label()
+        ProgressBarLoading = New BarProgress()
+        LabelVersi = New Label()
+        TimerLoading = New Timer(components)
+        CType(PictureBoxLogo, ComponentModel.ISupportInitialize).BeginInit()
+        SuspendLayout()
+        ' 
+        ' PictureBoxLogo
+        ' 
+        PictureBoxLogo.BackColor = Color.Transparent
+        PictureBoxLogo.Location = New Point(33, 34)
+        PictureBoxLogo.Name = "PictureBoxLogo"
+        PictureBoxLogo.Size = New Size(48, 48)
+        PictureBoxLogo.TabIndex = 0
+        PictureBoxLogo.TabStop = False
+        ' 
+        ' LabelJudul
+        ' 
+        LabelJudul.AutoSize = True
+        LabelJudul.BackColor = Color.Transparent
+        LabelJudul.Font = New Font("Segoe UI", 32F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelJudul.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        LabelJudul.Location = New Point(87, 28)
+        LabelJudul.Name = "LabelJudul"
+        LabelJudul.Size = New Size(143, 45)
+        LabelJudul.TabIndex = 1
+        LabelJudul.Text = "EduQuiz"
+        ' 
+        ' LabelSubjudul
+        ' 
+        LabelSubjudul.AutoSize = True
+        LabelSubjudul.BackColor = Color.Transparent
+        LabelSubjudul.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Pixel)
+        LabelSubjudul.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        LabelSubjudul.Location = New Point(95, 70)
+        LabelSubjudul.Name = "LabelSubjudul"
+        LabelSubjudul.Size = New Size(189, 15)
+        LabelSubjudul.TabIndex = 2
+        LabelSubjudul.Text = "Aplikasi Kuis Interaktif untuk Siswa"
+        ' 
+        ' LabelStatus
+        ' 
+        LabelStatus.AutoSize = True
+        LabelStatus.BackColor = Color.Transparent
+        LabelStatus.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Pixel)
+        LabelStatus.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        LabelStatus.Location = New Point(33, 179)
+        LabelStatus.Name = "LabelStatus"
+        LabelStatus.Size = New Size(93, 12)
+        LabelStatus.TabIndex = 3
+        LabelStatus.Text = "Memuat bank soal..."
+        ' 
+        ' LabelPersen
+        ' 
+        LabelPersen.BackColor = Color.Transparent
+        LabelPersen.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Pixel)
+        LabelPersen.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        LabelPersen.Location = New Point(327, 179)
+        LabelPersen.Name = "LabelPersen"
+        LabelPersen.Size = New Size(60, 14)
+        LabelPersen.TabIndex = 4
+        LabelPersen.Text = "0%"
+        LabelPersen.TextAlign = ContentAlignment.TopRight
+        ' 
+        ' ProgressBarLoading
+        ' 
+        ProgressBarLoading.Location = New Point(33, 197)
+        ProgressBarLoading.Name = "ProgressBarLoading"
+        ProgressBarLoading.Size = New Size(354, 6)
+        ProgressBarLoading.TabIndex = 5
+        ProgressBarLoading.WarnaBar = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        ProgressBarLoading.WarnaTrack = Color.FromArgb(CByte(0), CByte(71), CByte(143))
+        ' 
+        ' LabelVersi
+        ' 
+        LabelVersi.AutoSize = True
+        LabelVersi.BackColor = Color.Transparent
+        LabelVersi.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Pixel)
+        LabelVersi.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        LabelVersi.Location = New Point(33, 219)
+        LabelVersi.Name = "LabelVersi"
+        LabelVersi.Size = New Size(201, 12)
+        LabelVersi.TabIndex = 6
+        LabelVersi.Text = "Versi 1.1 · Kelompok G · Pemrograman Visual"
+        ' 
+        ' TimerLoading
+        ' 
+        TimerLoading.Interval = 150
+        ' 
+        ' FormSplash
+        ' 
+        AutoScaleDimensions = New SizeF(96F, 96F)
+        AutoScaleMode = AutoScaleMode.Dpi
+        BackColor = Color.FromArgb(CByte(4), CByte(99), CByte(188))
+        ClientSize = New Size(420, 255)
+        Controls.Add(PictureBoxLogo)
+        Controls.Add(LabelJudul)
+        Controls.Add(LabelSubjudul)
+        Controls.Add(LabelStatus)
+        Controls.Add(LabelPersen)
+        Controls.Add(ProgressBarLoading)
+        Controls.Add(LabelVersi)
+        Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel)
+        ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
+        FormBorderStyle = FormBorderStyle.None
+        MaximizeBox = False
+        Name = "FormSplash"
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "EduQuiz"
+        CType(PictureBoxLogo, ComponentModel.ISupportInitialize).EndInit()
+        ResumeLayout(False)
+        PerformLayout()
 
     End Sub
 

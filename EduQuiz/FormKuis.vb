@@ -24,7 +24,15 @@ Public Class FormKuis
 
     Private Sub SambungkanKartu(kartu As KartuPanel, pilihan As RadioButton)
         AddHandler kartu.Click, Sub() pilihan.Checked = True
-        AddHandler pilihan.CheckedChanged, Sub() kartu.Terpilih = pilihan.Checked
+        AddHandler pilihan.CheckedChanged, Sub()
+                                               kartu.Terpilih = pilihan.Checked
+                                               If pilihan.Checked Then
+                                                   If pilihan IsNot RadioButtonA Then RadioButtonA.Checked = False
+                                                   If pilihan IsNot RadioButtonB Then RadioButtonB.Checked = False
+                                                   If pilihan IsNot RadioButtonC Then RadioButtonC.Checked = False
+                                                   If pilihan IsNot RadioButtonD Then RadioButtonD.Checked = False
+                                               End If
+                                           End Sub
     End Sub
 
     Private Sub TampilkanSoal()
@@ -97,4 +105,7 @@ Public Class FormKuis
         End If
     End Sub
 
+    Private Sub PanelSoal_Paint(sender As Object, e As PaintEventArgs) Handles PanelSoal.Paint
+
+    End Sub
 End Class

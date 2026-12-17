@@ -17,6 +17,7 @@ Partial Class FormLogin
 
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        PanelKartuLogin = New KartuPanel()
         PictureBoxLogo = New PictureBox()
         LabelJudul = New Label()
         LabelSubjudul = New Label()
@@ -27,15 +28,36 @@ Partial Class FormLogin
         LabelCatatan = New Label()
         ButtonKeluar = New Button()
         ButtonMasuk = New Button()
+        PanelKartuLogin.SuspendLayout()
         CType(PictureBoxLogo, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
+        ' 
+        ' PanelKartuLogin
+        ' 
+        PanelKartuLogin.BackColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
+        PanelKartuLogin.Controls.Add(PictureBoxLogo)
+        PanelKartuLogin.Controls.Add(LabelJudul)
+        PanelKartuLogin.Controls.Add(LabelSubjudul)
+        PanelKartuLogin.Controls.Add(LabelNama)
+        PanelKartuLogin.Controls.Add(TextBoxNama)
+        PanelKartuLogin.Controls.Add(LabelKelas)
+        PanelKartuLogin.Controls.Add(ComboBoxKelas)
+        PanelKartuLogin.Controls.Add(LabelCatatan)
+        PanelKartuLogin.Controls.Add(ButtonKeluar)
+        PanelKartuLogin.Controls.Add(ButtonMasuk)
+        PanelKartuLogin.Location = New Point(200, 100)
+        PanelKartuLogin.Name = "PanelKartuLogin"
+        PanelKartuLogin.Size = New Size(460, 360)
+        PanelKartuLogin.TabIndex = 0
+        PanelKartuLogin.Terpilih = False
+        PanelKartuLogin.WarnaDasar = Color.FromArgb(CByte(255), CByte(255), CByte(255))
         ' 
         ' PictureBoxLogo
         ' 
         PictureBoxLogo.BackColor = Color.Transparent
-        PictureBoxLogo.Location = New Point(25, 21)
+        PictureBoxLogo.Location = New Point(32, 28)
         PictureBoxLogo.Name = "PictureBoxLogo"
-        PictureBoxLogo.Size = New Size(33, 33)
+        PictureBoxLogo.Size = New Size(42, 42)
         PictureBoxLogo.TabIndex = 0
         PictureBoxLogo.TabStop = False
         ' 
@@ -43,11 +65,11 @@ Partial Class FormLogin
         ' 
         LabelJudul.AutoSize = True
         LabelJudul.BackColor = Color.Transparent
-        LabelJudul.Font = New Font("Segoe UI", 17F, FontStyle.Bold, GraphicsUnit.Pixel)
+        LabelJudul.Font = New Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point)
         LabelJudul.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
-        LabelJudul.Location = New Point(69, 18)
+        LabelJudul.Location = New Point(86, 26)
         LabelJudul.Name = "LabelJudul"
-        LabelJudul.Size = New Size(229, 23)
+        LabelJudul.Size = New Size(256, 25)
         LabelJudul.TabIndex = 1
         LabelJudul.Text = "Selamat datang di EduQuiz"
         ' 
@@ -55,10 +77,11 @@ Partial Class FormLogin
         ' 
         LabelSubjudul.AutoSize = True
         LabelSubjudul.BackColor = Color.Transparent
+        LabelSubjudul.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point)
         LabelSubjudul.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
-        LabelSubjudul.Location = New Point(69, 42)
+        LabelSubjudul.Location = New Point(88, 53)
         LabelSubjudul.Name = "LabelSubjudul"
-        LabelSubjudul.Size = New Size(219, 13)
+        LabelSubjudul.Size = New Size(243, 17)
         LabelSubjudul.TabIndex = 2
         LabelSubjudul.Text = "Isi identitas kamu untuk memulai latihan."
         ' 
@@ -66,10 +89,11 @@ Partial Class FormLogin
         ' 
         LabelNama.AutoSize = True
         LabelNama.BackColor = Color.Transparent
+        LabelNama.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point)
         LabelNama.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
-        LabelNama.Location = New Point(25, 67)
+        LabelNama.Location = New Point(32, 92)
         LabelNama.Name = "LabelNama"
-        LabelNama.Size = New Size(81, 13)
+        LabelNama.Size = New Size(93, 17)
         LabelNama.TabIndex = 3
         LabelNama.Text = "Nama lengkap"
         ' 
@@ -77,42 +101,44 @@ Partial Class FormLogin
         ' 
         TextBoxNama.BackColor = Color.FromArgb(CByte(252), CByte(252), CByte(252))
         TextBoxNama.BorderStyle = BorderStyle.FixedSingle
-        TextBoxNama.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Pixel)
-        TextBoxNama.Location = New Point(25, 86)
+        TextBoxNama.Font = New Font("Segoe UI", 10.5F, FontStyle.Regular, GraphicsUnit.Point)
+        TextBoxNama.Location = New Point(32, 114)
         TextBoxNama.Name = "TextBoxNama"
-        TextBoxNama.Size = New Size(340, 23)
+        TextBoxNama.Size = New Size(396, 26)
         TextBoxNama.TabIndex = 4
         ' 
         ' LabelKelas
         ' 
         LabelKelas.AutoSize = True
         LabelKelas.BackColor = Color.Transparent
+        LabelKelas.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point)
         LabelKelas.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
-        LabelKelas.Location = New Point(25, 120)
+        LabelKelas.Location = New Point(32, 156)
         LabelKelas.Name = "LabelKelas"
-        LabelKelas.Size = New Size(33, 13)
+        LabelKelas.Size = New Size(39, 17)
         LabelKelas.TabIndex = 5
         LabelKelas.Text = "Kelas"
         ' 
         ' ComboBoxKelas
         ' 
         ComboBoxKelas.DropDownStyle = ComboBoxStyle.DropDownList
-        ComboBoxKelas.Font = New Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Pixel)
+        ComboBoxKelas.Font = New Font("Segoe UI", 10.5F, FontStyle.Regular, GraphicsUnit.Point)
         ComboBoxKelas.FormattingEnabled = True
         ComboBoxKelas.Items.AddRange(New Object() {"XI IPA 1", "XI IPA 2", "XI IPS 1", "XI IPS 2"})
-        ComboBoxKelas.Location = New Point(25, 139)
+        ComboBoxKelas.Location = New Point(32, 178)
         ComboBoxKelas.Name = "ComboBoxKelas"
-        ComboBoxKelas.Size = New Size(340, 23)
+        ComboBoxKelas.Size = New Size(396, 27)
         ComboBoxKelas.TabIndex = 6
         ' 
         ' LabelCatatan
         ' 
         LabelCatatan.AutoSize = True
         LabelCatatan.BackColor = Color.Transparent
+        LabelCatatan.Font = New Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point)
         LabelCatatan.ForeColor = Color.FromArgb(CByte(95), CByte(95), CByte(95))
-        LabelCatatan.Location = New Point(25, 221)
+        LabelCatatan.Location = New Point(32, 262)
         LabelCatatan.Name = "LabelCatatan"
-        LabelCatatan.Size = New Size(247, 13)
+        LabelCatatan.Size = New Size(268, 15)
         LabelCatatan.TabIndex = 7
         LabelCatatan.Text = "Data hanya tersimpan selama aplikasi berjalan."
         ' 
@@ -123,10 +149,11 @@ Partial Class FormLogin
         ButtonKeluar.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(228), CByte(228), CByte(228))
         ButtonKeluar.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(240), CByte(240), CByte(240))
         ButtonKeluar.FlatStyle = FlatStyle.Flat
+        ButtonKeluar.Font = New Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point)
         ButtonKeluar.ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
-        ButtonKeluar.Location = New Point(230, 248)
+        ButtonKeluar.Location = New Point(242, 296)
         ButtonKeluar.Name = "ButtonKeluar"
-        ButtonKeluar.Size = New Size(60, 23)
+        ButtonKeluar.Size = New Size(86, 34)
         ButtonKeluar.TabIndex = 8
         ButtonKeluar.Text = "Keluar"
         ButtonKeluar.UseVisualStyleBackColor = False
@@ -138,11 +165,11 @@ Partial Class FormLogin
         ButtonMasuk.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(0), CByte(90), CByte(158))
         ButtonMasuk.FlatAppearance.MouseOverBackColor = Color.FromArgb(CByte(26), CByte(120), CByte(201))
         ButtonMasuk.FlatStyle = FlatStyle.Flat
-        ButtonMasuk.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Pixel)
+        ButtonMasuk.Font = New Font("Segoe UI", 9.5F, FontStyle.Bold, GraphicsUnit.Point)
         ButtonMasuk.ForeColor = Color.FromArgb(CByte(255), CByte(255), CByte(255))
-        ButtonMasuk.Location = New Point(296, 248)
+        ButtonMasuk.Location = New Point(338, 296)
         ButtonMasuk.Name = "ButtonMasuk"
-        ButtonMasuk.Size = New Size(69, 23)
+        ButtonMasuk.Size = New Size(90, 34)
         ButtonMasuk.TabIndex = 9
         ButtonMasuk.Text = "Masuk"
         ButtonMasuk.UseVisualStyleBackColor = False
@@ -152,31 +179,23 @@ Partial Class FormLogin
         AcceptButton = ButtonMasuk
         AutoScaleDimensions = New SizeF(96F, 96F)
         AutoScaleMode = AutoScaleMode.Dpi
-        BackColor = Color.FromArgb(CByte(249), CByte(249), CByte(249))
-        ClientSize = New Size(390, 290)
-        Controls.Add(PictureBoxLogo)
-        Controls.Add(LabelJudul)
-        Controls.Add(LabelSubjudul)
-        Controls.Add(LabelNama)
-        Controls.Add(TextBoxNama)
-        Controls.Add(LabelKelas)
-        Controls.Add(ComboBoxKelas)
-        Controls.Add(LabelCatatan)
-        Controls.Add(ButtonKeluar)
-        Controls.Add(ButtonMasuk)
-        Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel)
+        BackColor = Color.FromArgb(CByte(245), CByte(247), CByte(250))
+        ClientSize = New Size(860, 560)
+        Controls.Add(PanelKartuLogin)
+        Font = New Font("Segoe UI", 9.5F, FontStyle.Regular, GraphicsUnit.Point)
         ForeColor = Color.FromArgb(CByte(26), CByte(26), CByte(26))
-        FormBorderStyle = FormBorderStyle.FixedSingle
-        MaximizeBox = False
+        MinimumSize = New Size(740, 520)
         Name = "FormLogin"
         StartPosition = FormStartPosition.CenterScreen
         Text = "EduQuiz - Masuk"
+        PanelKartuLogin.ResumeLayout(False)
+        PanelKartuLogin.PerformLayout()
         CType(PictureBoxLogo, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
-        PerformLayout()
 
     End Sub
 
+    Friend WithEvents PanelKartuLogin As KartuPanel
     Friend WithEvents PictureBoxLogo As System.Windows.Forms.PictureBox
     Friend WithEvents LabelJudul As System.Windows.Forms.Label
     Friend WithEvents LabelSubjudul As System.Windows.Forms.Label

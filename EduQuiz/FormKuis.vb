@@ -9,6 +9,7 @@ Public Class FormKuis
     Private Sub FormKuis_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.Text = NAMA_APLIKASI & " - Kuis " & NamaMapel(mapelDipilih)
         LabelMapel.Text = NamaMapel(mapelDipilih)
+        LabelMapel.Left = ProgressBarSoal.Right - LabelMapel.Width
         StatusLabelSiswa.Text = namaSiswa & " · " & kelas
         ProgressBarSoal.Maximum = JUMLAH_SOAL
 
@@ -20,6 +21,11 @@ Public Class FormKuis
         ResetKuis()
         daftarSoal = AmbilSoal(mapelDipilih)
         TampilkanSoal()
+    End Sub
+
+    Private Sub FormKuis_Resize(sender As Object, e As EventArgs) Handles MyBase.Resize
+        If ProgressBarSoal Is Nothing OrElse LabelMapel Is Nothing Then Return
+        LabelMapel.Left = ProgressBarSoal.Right - LabelMapel.Width
     End Sub
 
     Private Sub SambungkanKartu(kartu As KartuPanel, pilihan As RadioButton)
@@ -79,7 +85,9 @@ Public Class FormKuis
             Dim nilai As Integer = jumlahBenar * NILAI_PER_SOAL
             MessageBox.Show("Kuis selesai! Nilai kamu: " & nilai & " (Grade " & HitungGrade(nilai).ToString() & ").",
                             "Informasi", MessageBoxButtons.OK, MessageBoxIcon.Information)
+            SimpanStatusWindow(Me)
             Dim formHasil As New FormHasil()
+            TerapkanStatusWindow(formHasil)
             formHasil.Show()
             pindah = True
             Me.Close()
@@ -93,7 +101,12 @@ Public Class FormKuis
                                                       MessageBoxButtons.YesNo, MessageBoxIcon.Question)
         If jawaban <> DialogResult.Yes Then Return
 
-        Application.OpenForms("FormMenu").Show()
+        SimpanStatusWindow(Me)
+        Dim menu As Form = Application.OpenForms("FormMenu")
+        If menu IsNot Nothing Then
+            TerapkanStatusWindow(menu)
+            menu.Show()
+        End If
         pindah = True
         Me.Close()
     End Sub
@@ -103,9 +116,5 @@ Public Class FormKuis
             e.Cancel = True
             ButtonKeluar.PerformClick()
         End If
-    End Sub
-
-    Private Sub PanelSoal_Paint(sender As Object, e As PaintEventArgs) Handles PanelSoal.Paint
-
     End Sub
 End Class

@@ -6,6 +6,17 @@ Public Class FormLogin
     Private Sub FormLogin_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.Text = NAMA_APLIKASI & " - Masuk"
         PictureBoxLogo.Image = BuatLogo(PictureBoxLogo.Width, Aksen, Color.White)
+        PusatkanKartu()
+    End Sub
+
+    Private Sub FormLogin_Resize(sender As Object, e As EventArgs) Handles MyBase.Resize
+        PusatkanKartu()
+    End Sub
+
+    Private Sub PusatkanKartu()
+        If PanelKartuLogin Is Nothing Then Return
+        PanelKartuLogin.Left = Math.Max(16, (ClientSize.Width - PanelKartuLogin.Width) \ 2)
+        PanelKartuLogin.Top = Math.Max(16, (ClientSize.Height - PanelKartuLogin.Height) \ 2)
     End Sub
 
     Private Sub ButtonMasuk_Click(sender As Object, e As EventArgs) Handles ButtonMasuk.Click
@@ -36,7 +47,9 @@ Public Class FormLogin
         namaSiswa = inputNama
         kelas = ComboBoxKelas.SelectedItem.ToString()
 
+        SimpanStatusWindow(Me)
         Dim formMenu As New FormMenu()
+        TerapkanStatusWindow(formMenu)
         formMenu.Show()
         pindah = True
         Me.Close()
@@ -49,9 +62,5 @@ Public Class FormLogin
     ''' <summary>Splash hanya disembunyikan, jadi menutup Login lewat tombol X harus mengakhiri aplikasi.</summary>
     Private Sub FormLogin_FormClosed(sender As Object, e As FormClosedEventArgs) Handles MyBase.FormClosed
         If Not pindah AndAlso e.CloseReason = CloseReason.UserClosing Then Application.Exit()
-    End Sub
-
-    Private Sub LabelJudul_Click(sender As Object, e As EventArgs) Handles LabelJudul.Click
-
     End Sub
 End Class

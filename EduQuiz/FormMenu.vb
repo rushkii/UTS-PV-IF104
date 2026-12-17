@@ -25,6 +25,7 @@ Public Class FormMenu
                                                    If pilihan IsNot RadioButtonMatematika Then RadioButtonMatematika.Checked = False
                                                    If pilihan IsNot RadioButtonIPA Then RadioButtonIPA.Checked = False
                                                    If pilihan IsNot RadioButtonInggris Then RadioButtonInggris.Checked = False
+                                                   StatusLabelPesan.Text = "Siap · Mata pelajaran dipilih: " & pilihan.Text
                                                End If
                                            End Sub
     End Sub
@@ -50,7 +51,9 @@ Public Class FormMenu
             Return
         End If
 
+        SimpanStatusWindow(Me)
         Dim formKuis As New FormKuis()
+        TerapkanStatusWindow(formKuis)
         formKuis.Show()
         Me.Hide()
     End Sub
